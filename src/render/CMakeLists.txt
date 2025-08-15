@@ -22,6 +22,8 @@ set(MUJOCO_RENDER_SRCS
     render_gl2.h
     render_gl3.c
     render_gl3.h
+    #render_gl45_3.c
+    #render_gl45_3.h
     render_util.c
     render_util.h
 )
